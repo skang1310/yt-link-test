@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>YT in-app link test</title>
+<style>body{font-family:-apple-system,sans-serif;padding:16px;line-height:1.5}a{display:block;padding:14px;margin:10px 0;border:1px solid #999;border-radius:8px;text-decoration:none}#ua{font-size:12px;word-break:break-all;background:#f3f3f3;padding:8px}</style>
+</head><body>
+<h3>YouTube iOS in-app link test (Singular Shop)</h3>
+<p id="kind"></p>
+<p id="ua"></p>
+<p id="t"></p>
+<ol style="padding-left:0;list-style:none">
+<li><a href="https://shop-app.singular.net/Ekrzh/seeu?_smtype=3&amp;_forward_params=1&amp;_dl=singularshop%3A%2F%2Fproduct%2F7&amp;_p=%7B%22deep_link_value%22%3A%22product%22%2C%22deep_link_sub1%22%3A%227%22%7D">A. 현재 방식 (파라미터 없음)</a></li>
+<li><a href="https://shop-app.singular.net/Ekrzh/seeu?_smtype=3&amp;_forward_params=1&amp;_dl=singularshop%3A%2F%2Fproduct%2F7&amp;_p=%7B%22deep_link_value%22%3A%22product%22%2C%22deep_link_sub1%22%3A%227%22%7D&amp;_force_redirect=1">B. _force_redirect=1</a></li>
+<li><a href="https://shop-app.singular.net/Ekrzh/seeu?_smtype=3&amp;_forward_params=1&amp;_dl=singularshop%3A%2F%2Fproduct%2F7&amp;_p=%7B%22deep_link_value%22%3A%22product%22%2C%22deep_link_sub1%22%3A%227%22%7D&amp;_ios_v2=all">C. _ios_v2=all</a></li>
+<li><a href="https://shop-app.singular.net/Ekrzh/seeu?_smtype=3&amp;_forward_params=1&amp;_dl=singularshop%3A%2F%2Fproduct%2F7&amp;_p=%7B%22deep_link_value%22%3A%22product%22%2C%22deep_link_sub1%22%3A%227%22%7D&amp;force_ios_landing_page=1&amp;_force_redirect=1">D. force_ios_landing_page=1&_force_redirect=1</a></li>
+</ol>
+<script>
+var ua=navigator.userAgent;
+document.getElementById('ua').textContent=ua;
+document.getElementById('kind').textContent = /Safari\//.test(ua) ? 'Safari 토큰 있음 (Safari 또는 SFSafariViewController)' : 'Safari 토큰 없음 (WKWebView 인앱, 고객 161건과 같은 유형)';
+document.getElementById('t').textContent='열람 시각: '+new Date().toString();
+</script>
+</body></html>
